@@ -1,4 +1,0 @@
-<resources>
-    <string name="app_name">Balance</string>
-    <string name="a11y_description">Balance определяет, какое приложение открыто на экране, и закрывает его, когда дневной лимит исчерпан. Содержимое экрана не читается и не передаётся.</string>
-</resources>
